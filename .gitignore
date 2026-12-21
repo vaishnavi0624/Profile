@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vercel/
+
+# Environment — never commit secrets (.env.example stays tracked)
+.env
+.env.*
+!.env.example
+*.local
+
+# Build / tooling artefacts
+*.tsbuildinfo
+*.log
+.DS_Store
